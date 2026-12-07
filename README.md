@@ -54,6 +54,7 @@ Awesome-Long2short-on-LRMs is a collection of state-of-the-art, novel, exciting 
 
 | Time | Title                                                      |  Venue  |                           Paper                            |                            Code                            |
 | ---- | -------------------------------------------------------- | :-----: | :-------------------------------------------------------: | :-------------------------------------------------------: |
+| 2025.05 | **Interleaved Reasoning for Large Language Models via Reinforcement Learning** |   arXiv     | [link](https://arxiv.org/abs/2505.19640) |        -     |
 | 2025.03 | **DAPO: an Open-source RL System from ByteDance Seed and Tsinghua AIR** |   arXiv     | [link](https://dapo-sia.github.io/static/pdf/dapo_paper.pdf) |   [link](https://github.com/volcengine/verl/tree/gm-tyx/puffin/main/recipe/dapo)    |
 | 2025.03 | **L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning** | arXiv | [link](https://www.arxiv.org/pdf/2503.04697) | [link](https://github.com/cmu-l3/l1) |
 | 2025.02 | **Training Language Models to Reason Efficiently** |   arXiv     | [link](https://arxiv.org/abs/2502.04463) |        [link](https://github.com/Zanette-Labs/efficient-reasoning)     |
