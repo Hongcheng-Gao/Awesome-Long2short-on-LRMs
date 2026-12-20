@@ -81,6 +81,7 @@ Latent space compression replaces reasoning token with latent space, allowing mo
 | 2024.09 | **Expediting and Elevating Large Language Model Reasoning via Hidden Chain-of-Thought Decoding** | arXiv | [link](https://arxiv.org/pdf/2409.08561) |    -   |
 | 2024.05 | **From Explicit CoT to Implicit CoT: Learning to Internalize CoT Step by Step** | arXiv | [link](https://arxiv.org/pdf/2405.14838) | [link](https://github.com/da03/internalize_cot_step_by_step) |
 | 2024.03 | **Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking** | arXiv | [link](https://arxiv.org/abs/2403.09629) | [link](https://github.com/ezelikman/quiet-star) |
+| 2023.11 | **Implicit Chain of Thought Reasoning via Knowledge Distillation** | arXiv | [link](https://arxiv.org/abs/2311.01460) | [link](https://github.com/da03/implicit_chain_of_thought) |
 | 2023.10 | **Think before you speak: Training Language Models With Pause Tokens** |   arXiv     | [link](https://arxiv.org/abs/2310.02226v3) |        -     |
 
 
